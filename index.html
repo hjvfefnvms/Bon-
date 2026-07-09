@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BON! Coffee - Premium Enterprise Experience</title>
+    <meta name="description"
+        content="Discover the ultimate premium luxury coffee culture at BON! Coffee. Fresh roasting, professional baristas, and artisanal brewing.">
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="BON! Coffee - Premium Coffee Experience">
+    <meta property="og:description" content="Luxury coffee shop experience with modern digital ordering.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress and Preloader -->
+    <div id="scroll-progress"></div>
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+        <h2 class="loader-text">BON! Coffee</h2>
+    </div>
+
+    <!-- Sticky Header & Navbar -->
+    <header class="main-header">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="nav-logo" id="logo-anim">
+                <span class="gold-text">BON!</span> <span class="white-text">Coffee</span>
+            </div>
+
+            <div class="nav-container">
+                <ul class="nav-menu" id="nav-links">
+                    <li><a href="#hero" data-i18n="nav_home" class="nav-item active">Bosh sahifa</a></li>
+                    <li><a href="#about" data-i18n="nav_about" class="nav-item">Biz haqimizda</a></li>
+                    <li><a href="#menu-section" data-i18n="nav_menu" class="nav-item">Menyu</a></li>
+                    <li><a href="#benefits" data-i18n="nav_benefits" class="nav-item">Foydalari</a></li>
+                    <li><a href="#history" data-i18n="nav_history" class="nav-item">Tarix</a></li>
+                    <li><a href="#branches" data-i18n="nav_branches" class="nav-item">Filiallar</a></li>
+                    <li><a href="#gallery" data-i18n="nav_gallery" class="nav-item">Galereya</a></li>
+                    <li><a href="#faq" data-i18n="nav_faq" class="nav-item">FAQ</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact" class="nav-item">Aloqa</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <!-- Global Controls -->
+                <div class="search-wrapper">
+                    <input type="text" id="global-search" placeholder="Qidirish..."
+                        data-i18n-placeholder="search_placeholder">
+                </div>
+
+                <button id="theme-toggle" class="control-btn" aria-label="Toggle Theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-12.37c-.39-.39-.39-1.03 0-1.41s1.03-.39 1.41 0l1.06 1.06c.39.39.39 1.03 0 1.41s-1.03.39-1.41 0l-1.06-1.06zm-12.37 12.37c-.39-.39-.39-1.03 0-1.41s1.03-.39 1.41 0l1.06 1.06c.39.39.39 1.03 0 1.41s-1.03.39-1.41 0l-1.06-1.06z" />
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12.3 2c1.42 0 2.77.3 4 .83-2.51 1.63-4.2 4.42-4.2 7.6 0 3.19 1.69 5.97 4.2 7.6-1.23.53-2.58.83-4 .83-5.52 0-10-4.48-10-10S6.78 2 12.3 2z" />
+                    </svg>
+                </button>
+
+                <div class="lang-switcher">
+                    <button class="lang-btn current-lang" id="lang-menu-btn">UZ</button>
+                    <div class="lang-dropdown" id="lang-dropdown">
+                        <span data-lang="en">EN</span>
+                        <span data-lang="uz">UZ</span>
+                        <span data-lang="ru">RU</span>
+                    </div>
+                </div>
+
+                <div class="hamburger" id="hamburger-menu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title animate-reveal" data-i18n="hero_title">Mukammal Qahva San'ati</h1>
+                <p class="hero-subtitle animate-reveal" data-i18n="hero_subtitle">Har bir tomchida yuqori sifat va
+                    his-tuyg'ular uyg'unligi.</p>
+                <div class="hero-buttons animate-reveal">
+                    <a href="#menu-section" class="btn btn-primary" data-i18n="btn_explore">Menyuni Ko'rish</a>
+                    <button class="btn btn-secondary" onclick="openModal('order-modal')" data-i18n="btn_order_now">Hozir
+                        Buyurtma Berish</button>
+                    <a href="#branches" class="btn btn-outline" data-i18n="btn_find_branch">Filialni Topish</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Company Section -->
+        <section id="about" class="about-section container">
+            <div class="section-header">
+                <h2 data-i18n="about_heading">BON! Coffee Haqimizda</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-panel animate-scroll">
+                    <h3 data-i18n="about_mission_title">Bizning Missiyamiz</h3>
+                    <p data-i18n="about_mission_desc">Har bir mehmonga faqat eng yuqori navli va mukammal darajada
+                        qovurilgan qahva donlaridan tayyorlangan ichimliklarni ulashish orqali haqiqiy qahva
+                        madaniyatini yuksaltirish.</p>
+                </div>
+                <div class="about-card glass-panel animate-scroll">
+                    <h3 data-i18n="about_vision_title">Bizning Vizyonimiz</h3>
+                    <p data-i18n="about_vision_desc">O'zbekistonda uchinchi to'lqin qahva sanoati yetakchisi bo'lish,
+                        har bir shaharda mukammal muhit va barqaror yuqori sifat standartlarini ta'minlash.</p>
+                </div>
+                <div class="about-card glass-panel animate-scroll">
+                    <h3 data-i18n="about_values_title">Bizning Qadriyatlarimiz</h3>
+                    <p data-i18n="about_values_desc">Mutloq shaffoflik, hunarmand baristalarga bo'lgan hurmat, ekologik
+                        toza muhitni qo'llab-quvvatlash va har bir mijozni oila a'zodek kutib olish.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Filterable Catalog Menu -->
+        <section id="menu-section" class="menu-section container">
+            <div class="section-header">
+                <h2 data-i18n="menu_heading">Eksklyuziv Qahva Menyusi</h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="menu-controls glass-panel">
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Barchasi</button>
+                    <button class="filter-btn" data-filter="hot" data-i18n="filter_hot">Issiq Qahvalar</button>
+                    <button class="filter-btn" data-filter="cold" data-i18n="filter_cold">Muzdek Ichimliklar</button>
+                    <button class="filter-btn" data-filter="alternative" data-i18n="filter_alternative">Muqobil
+                        Usullar</button>
+                </div>
+                <div class="sort-group">
+                    <select id="menu-sort" class="sort-select" aria-label="Sort products">
+                        <option value="default" data-i18n="sort_default">Saralash</option>
+                        <option value="price-asc" data-i18n="sort_price_asc">Narx: Arzonidan</option>
+                        <option value="price-desc" data-i18n="sort_price_desc">Narx: Qimmatidan</option>
+                        <option value="calories" data-i18n="sort_calories">Kaloriya bo'yicha</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="menu-grid" class="menu-grid">
+                <!-- Rendered dynamically by script.js -->
+            </div>
+        </section>
+
+        <!-- Coffee Benefits -->
+        <section id="benefits" class="benefits-section container">
+            <div class="section-header">
+                <h2 data-i18n="benefits_heading">Qahvaning Inson Organizmiga Foydalari</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="benefits-grid" id="benefits-container">
+                <!-- Rendered dynamically via JS dictionary loop -->
+            </div>
+        </section>
+
+        <!-- History Timeline -->
+        <section id="history" class="history-section container">
+            <div class="section-header">
+                <h2 data-i18n="history_heading">Qahva Tarixi Va Rivojlanishi</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="timeline" id="history-timeline">
+                <!-- Dynamic Content Injection -->
+            </div>
+        </section>
+
+        <!-- Enterprise Statistics Counters -->
+        <section class="stats-section">
+            <div class="stats-grid container">
+                <div class="stat-item glass-panel">
+                    <div class="counter" data-target="150000">0</div>
+                    <p data-i18n="stat_customers">Mamnun Mijozlar</p>
+                </div>
+                <div class="stat-item glass-panel">
+                    <div class="counter" data-target="450000">0</div>
+                    <p data-i18n="stat_cups">Sotilgan Qahvalar</p>
+                </div>
+                <div class="stat-item glass-panel">
+                    <div class="counter" data-target="12">0</div>
+                    <p data-i18n="stat_branches">Zamonaviy Filiallar</p>
+                </div>
+                <div class="stat-item glass-panel">
+                    <div class="counter" data-target="8">0</div>
+                    <p data-i18n="stat_experience">Yillik Tajriba</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Branches & Map Ecosystem -->
+        <section id="branches" class="branches-section container">
+            <div class="section-header">
+                <h2 data-i18n="branches_heading">Bizning Filiallarimiz</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="branches-wrapper">
+                <div class="branches-list" id="branches-container">
+                    <!-- Dynamic Generation -->
+                </div>
+                <div class="map-area glass-panel">
+                    <div class="map-placeholder">
+                        <div class="map-mock-ui">
+                            <h4 data-i18n="map_title">Interaktiv Google Maps</h4>
+                            <p data-i18n="map_desc">Toshkent shahridagi markaziy BON! Coffee nuqtalari koordinatalari
+                                yuklangan.</p>
+                            <div class="map-buttons">
+                                <button class="btn btn-primary btn-sm" onclick="alert('Google Maps ilovasiga o‘tish')"
+                                    data-i18n="map_open">Xaritani Ochish</button>
+                                <button class="btn btn-secondary btn-sm" id="copy-addr-btn"
+                                    data-i18n="map_copy">Manzilni Nusxalash</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials/Reviews Slider -->
+        <section class="reviews-section container">
+            <div class="section-header">
+                <h2 data-i18n="reviews_heading">Mijozlarimizdan Haqiqiy Fikrlar</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="slider-outer">
+                <div class="reviews-slider" id="reviews-container">
+                    <!-- Dynamic review generation -->
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-arrow" id="prev-review" aria-label="Previous review">←</button>
+                    <button class="slider-arrow" id="next-review" aria-label="Next review">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Masonry Gallery -->
+        <section id="gallery" class="gallery-section container">
+            <div class="section-header">
+                <h2 data-i18n="gallery_heading">Foto Galereya</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="gallery-masonry" id="gallery-grid">
+                <!-- Injected via Script -->
+            </div>
+        </section>
+
+        <!-- Enterprise Level FAQ Accordion (20 Questions) -->
+        <section id="faq" class="faq-section container">
+            <div class="section-header">
+                <h2 data-i18n="faq_heading">Ko'p Beriladigan Savollar</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="faq-accordion" id="faq-container">
+                <!-- Generated dynamically via JS array loop -->
+            </div>
+        </section>
+
+        <!-- Advanced Validation Contact Form -->
+        <section id="contact" class="contact-section container">
+            <div class="section-header">
+                <h2 data-i18n="contact_heading">Biz Bilan Bog'lanish</h2>
+                <div class="gold-divider"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info glass-panel">
+                    <h3 data-i18n="contact_info_title">Markaziy Ofis</h3>
+                    <p><strong>Email:</strong> info@boncoffee.uz</p>
+                    <p><strong>Phone:</strong> +998 (71) 200-88-44</p>
+                    <p><strong>Address:</strong> O'zbekiston, Toshkent sh., Amir Temur ko'chasi, 45-uy.</p>
+                </div>
+                <form id="enterprise-contact-form" class="contact-form glass-panel" novalidate>
+                    <div class="form-group">
+                        <label for="form-name" data-i18n="lbl_name">Ism-sharifingiz</label>
+                        <input type="text" id="form-name" required placeholder="Ismingizni yozing">
+                        <span class="error-msg" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-phone" data-i18n="lbl_phone">Telefon raqamingiz</label>
+                        <input type="tel" id="form-phone" required placeholder="+998901234567">
+                        <span class="error-msg" id="phone-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email" data-i18n="lbl_email">Elektron pochta (Ixtiyoriy)</label>
+                        <input type="email" id="form-email" placeholder="example@mail.com">
+                        <span class="error-msg" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-msg" data-i18n="lbl_message">Xabaringiz</label>
+                        <textarea id="form-msg" rows="4" required
+                            placeholder="Fikringiz yoki taklifingiz..."></textarea>
+                        <span class="error-msg" id="msg-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100" data-i18n="btn_submit_msg">Xabar
+                        Yuborish</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer System -->
+    <footer class="main-footer">
+        <div class="footer-grid container">
+            <div class="footer-brand">
+                <h3>BON! Coffee</h3>
+                <p data-i18n="footer_brand_desc">Premium darajadagi qahva madaniyati, shinam interyer va unutilmas ta'm
+                    ekotizimi.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_quick_links">Tezkor Linklar</h4>
+                <ul>
+                    <li><a href="#hero">Bosh sahifa</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#menu-section">Menyu</a></li>
+                    <li><a href="#branches">Filiallar</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer_subscribe">Yangiliklarga Obuna Bo'ling</h4>
+                <div class="newsletter-input-wrapper">
+                    <input type="email" id="newsletter-email" placeholder="Sizning tilingizda yozing..."
+                        aria-label="Email field">
+                    <button id="newsletter-submit-btn">➔</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 BON! Coffee Enterprise Architecture. All Rights Reserved.</p>
+            <div class="footer-legal">
+                <span data-i18n="legal_privacy">Maxfiylik Siyosati</span> | <span data-i18n="legal_terms">Foydalanish
+                    Shartlari</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Comprehensive Modal Framework Ecosystem -->
+    <!-- 1. Quick View Modal -->
+    <div id="quickview-modal" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content glass-panel">
+            <button class="close-modal-btn" onclick="closeModal('quickview-modal')">&times;</button>
+            <div id="quickview-target"></div>
+        </div>
+    </div>
+
+    <!-- 2. Interactive Order Modal -->
+    <div id="order-modal" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content glass-panel">
+            <button class="close-modal-btn" onclick="closeModal('order-modal')">&times;</button>
+            <h3 data-i18n="order_modal_title">Tezkor Onlayn Buyurtma</h3>
+            <form id="modal-order-form" novalidate style="margin-top: 1.5rem;">
+                <div class="form-group">
+                    <label for="order-select-product" data-i18n="lbl_select_coffee">Qahva turini tanlang</label>
+                    <select id="order-select-product" class="sort-select"></select>
+                </div>
+                <div class="form-group">
+                    <label for="order-size" data-i18n="lbl_size">O'lchamini tanlang</label>
+                    <select id="order-size" class="sort-select">
+                        <option value="small" data-i18n="opt_small">Kichik (Small)</option>
+                        <option value="medium" data-i18n="opt_medium">O'rtacha (Medium)</option>
+                        <option value="large" data-i18n="opt_large">Katta (Large)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary w-100" style="margin-top: 1rem;"
+                    data-i18n="btn_confirm_order">Buyurtmani Tasdiqlash</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 3. Cookie Consent Dialog -->
+    <div id="cookie-banner" class="cookie-consent glass-panel">
+        <p data-i18n="cookie_text">Biz veb-sayt samaradorligini va foydalanuvchi tajribasini yanada yaxshilash maqsadida
+            cookie fayllaridan foydalanamiz.</p>
+        <button class="btn btn-primary btn-sm" id="accept-cookies" data-i18n="cookie_accept">Qabul Qilish</button>
+    </div>
+
+    <!-- Floating UI Control Actions -->
+    <button id="back-to-top" aria-label="Scroll back to top">↑</button>
+    <a href="https://wa.me/998712008844" target="_blank" rel="noopener noreferrer" id="whatsapp-floating"
+        aria-label="Contact via WhatsApp">💬</a>
+
+    <!-- Notification Toast Center -->
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
